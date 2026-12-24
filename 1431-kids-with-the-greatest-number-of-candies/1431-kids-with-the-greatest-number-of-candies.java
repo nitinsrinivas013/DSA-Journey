@@ -4,7 +4,7 @@ class Solution {
         ArrayList<Boolean> list = new ArrayList<>();
 
         int size = candies.length;
-        int largest = Integer.MIN_VALUE;
+        int largest = 0;
 
         for(int x : candies){
             if(x > largest){
