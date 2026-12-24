@@ -155,6 +155,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [1480-running-sum-of-1d-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1732-find-the-highest-altitude) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1929-concatenation-of-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1929-concatenation-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1991-find-the-middle-index-in-array) |
 ## Tree
 |  |
@@ -320,6 +321,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | ------- |
 | [0258-add-digits](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0258-add-digits) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1929-concatenation-of-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1929-concatenation-of-array) |
 ## Number Theory
 |  |
 | ------- |
