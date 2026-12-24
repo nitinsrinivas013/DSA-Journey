@@ -6,9 +6,9 @@ class Solution {
         int answerArray[] = new int[2*size];
 
         
-        for(int i=0; i < 2*size; i++){
-            int j = i % size;
-            answerArray[i] = nums[j];
+        for(int i=0; i < size; i++){
+            answerArray[i] = nums[i];
+            answerArray[i + size] = nums[i];
         }
         return answerArray;
     }
