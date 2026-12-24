@@ -147,6 +147,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0268-missing-number](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0485-max-consecutive-ones](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0904-fruit-into-baskets) |
