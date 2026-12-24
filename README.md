@@ -152,6 +152,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0904-fruit-into-baskets](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [1109-corporate-flight-bookings](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1109-corporate-flight-bookings) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
 | [1732-find-the-highest-altitude](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1732-find-the-highest-altitude) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1823-find-the-winner-of-the-circular-game) |
