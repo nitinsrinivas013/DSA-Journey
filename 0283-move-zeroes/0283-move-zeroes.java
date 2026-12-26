@@ -3,16 +3,14 @@ class Solution {
 
         int lastZeroIndex = 0;
 
-        for(int x : nums){
-            if(x != 0){
-                int temp = x;
-                x = nums[lastZeroIndex];
+        for(int i=0; i<nums.length; i++){
+            if(nums[i] != 0){
+                int temp = nums[i];
+                nums[i] = nums[lastZeroIndex];
                 nums[lastZeroIndex] = temp;
                 lastZeroIndex++;
             }
         }
-        for(int i=lastZeroIndex; i<nums.length; i++){
-            nums[i] = 0;
-        }
+        
     }
 }
