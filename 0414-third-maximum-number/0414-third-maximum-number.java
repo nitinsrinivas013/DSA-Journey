@@ -1,34 +1,30 @@
 class Solution {
     public int thirdMax(int[] nums) {
 
-        Arrays.sort(nums);
-        int size = nums.length;
+        long firstMax = Long.MIN_VALUE;
+        long secondMax = Long.MIN_VALUE;
+        long thirdMax = Long.MIN_VALUE;
 
-        int left = 0;
-        int right = size-1;
-
-        while(left <= right){
-            int temp = nums[left];
-            nums[left] = nums[right];
-            nums[right] = temp;
-            left++;
-            right--;
-        }
-        
-
-        int numOfUniqueElementsCounted = 1;
-        for(int i=1; i<size; i++){
-
-            if(numOfUniqueElementsCounted == 3){
-                return nums[i-1];
+        for(int x : nums){
+            if(x == firstMax || x == secondMax || x == thirdMax){
+                continue;
             }
-
-            if(nums[i] != nums[i-1]){
-                numOfUniqueElementsCounted++;
+            if(x > firstMax){
+                thirdMax = secondMax;
+                secondMax = firstMax;
+                firstMax = x;
+            }
+            else if(x > secondMax && x != firstMax){
+                thirdMax = secondMax;
+                secondMax = x;
+            }
+            else if(x > thirdMax && x != secondMax){
+                thirdMax = x;
             }
         }
-
-        return (numOfUniqueElementsCounted == 3 ? nums[size-1] : nums[0]);
-          
+        if(thirdMax == Long.MIN_VALUE){
+            return (int)firstMax;
+        }
+        return (int)thirdMax;   
     }
 }
