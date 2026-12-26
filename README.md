@@ -148,6 +148,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0268-missing-number](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0303-range-sum-query-immutable) |
+| [0414-third-maximum-number](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0414-third-maximum-number) |
 | [0485-max-consecutive-ones](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0485-max-consecutive-ones) |
 | [0704-binary-search](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0724-find-pivot-index) |
@@ -318,6 +319,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0016-3sum-closest](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0016-3sum-closest) |
 | [0268-missing-number](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0389-find-the-difference) |
+| [0414-third-maximum-number](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0414-third-maximum-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
 | [0987-vertical-order-traversal-of-a-binary-tree](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0987-vertical-order-traversal-of-a-binary-tree) |
 ## Simulation
