@@ -154,6 +154,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0724-find-pivot-index](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0724-find-pivot-index) |
 | [0904-fruit-into-baskets](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0904-fruit-into-baskets) |
 | [0977-squares-of-a-sorted-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
+| [1089-duplicate-zeros](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1089-duplicate-zeros) |
 | [1109-corporate-flight-bookings](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1109-corporate-flight-bookings) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1480-running-sum-of-1d-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1480-running-sum-of-1d-array) |
@@ -254,6 +255,7 @@ Happy coding & keep building your algorithmic muscle! 💪
 | [0345-reverse-vowels-of-a-string](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0345-reverse-vowels-of-a-string) |
 | [0443-string-compression](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0443-string-compression) |
 | [0977-squares-of-a-sorted-array](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/0977-squares-of-a-sorted-array) |
+| [1089-duplicate-zeros](https://github.com/nitinsrinivas013/DSA-Journey/tree/master/1089-duplicate-zeros) |
 ## Bit Manipulation
 |  |
 | ------- |
